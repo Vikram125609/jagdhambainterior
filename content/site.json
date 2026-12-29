@@ -1,0 +1,24 @@
+{
+  "name": "Jagdhamba Interior",
+  "headline": "We build the inside of your home.",
+  "intro": "Kitchens, wardrobes, ceilings and complete interiors for homes, shops and offices.",
+  "phone": "+91 98208 56006",
+  "whatsapp": "919820856006",
+  "email": "jagdhambainterior11@gmail.com",
+  "address": "5, Nisarga Apartment Azad Road Vile Parle East Mumbai 400057",
+  "hours": "Monday to Saturday, 10 am to 7 pm",
+  "services": [
+    { "name": "Modular kitchens", "text": "Cabinets, counters and storage planned around how you cook." },
+    { "name": "Wardrobes", "text": "Sliding or hinged, built to the full height of your room." },
+    { "name": "False ceilings", "text": "Clean ceiling work with the lighting planned in." },
+    { "name": "TV units and panelling", "text": "Wall panels and units that keep the wires out of sight." },
+    { "name": "Furniture", "text": "Beds, tables, sofas and storage made to your measurements." },
+    { "name": "Shops and offices", "text": "Counters, displays, cabins and workstations." }
+  ],
+  "steps": [
+    { "name": "We visit", "text": "We see the space, take measurements and listen to what you need." },
+    { "name": "We plan", "text": "You get a layout, material choices and a written quote." },
+    { "name": "We build", "text": "Our team does the work and keeps you updated at each stage." },
+    { "name": "We hand over", "text": "We check every shutter, drawer and light with you before we finish." }
+  ]
+}

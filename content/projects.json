@@ -1,0 +1,30 @@
+[
+  {
+    "client": "Mr. Vivek Pandit (mckinsey)",
+    "location": "Tardeo, Mumbai",
+    "type": "Home",
+    "folder": "vivek-pandit",
+    "summary": "An old kitchen opened up and rebuilt with modular units, a longer counter and a dining corner. Deep drawers replaced the lower shelves, so nothing is hard to reach."
+  },
+  {
+    "client": "Mr. Dileep Nath (Angel Investor)",
+    "location": "Santacruz, Mumbai",
+    "type": "Home",
+    "folder": "dileep-nath",
+    "summary": "A full home interior for a family of four. Warm wood tones run through the living room, kitchen and bedrooms, with storage built into every wall that could take it."
+  },
+  {
+    "client": "Wallance Pharma Office",
+    "location": "Andheri, Mumbai",
+    "type": "Office",
+    "folder": "wallance-pharma-office",
+    "summary": "A compact office planned for a team of twelve. Workstations sit along the windows, files stay behind closed storage, and visitors have their own waiting area."
+  },
+  {
+    "client": "Mr. Harbacchan Singh (Businessman)",
+    "location": "Juhu, Mumbai",
+    "type": "Home",
+    "folder": "harbacchan-singh",
+    "summary": "A clothing store with open hanging along both walls and a clear path to the billing counter. The fittings are kept plain so the clothes get the attention."
+  }
+]
